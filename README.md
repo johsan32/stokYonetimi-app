@@ -1,0 +1,1 @@
+# stokYonetimi-app
