@@ -1,4 +1,4 @@
-[Google Play'de Lingova'yı görüntüle](https://play.google.com/store/apps/details?id=com.stokradar&hl=tr)
+[Google Play'de Stok Yönetimi'ni görüntüle](https://play.google.com/store/apps/details?id=com.stokradar&hl=tr)
 # 📦 Stok Yönetimi
 
 Modern ve kullanıcı dostu bir **mobil stok yönetim uygulaması**.
